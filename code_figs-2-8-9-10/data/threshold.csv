@@ -1,9 +1,0 @@
-fp_Hz,Vpp_V,grows,time_until_visible
-11.05,0.75,no,
-11.05,0.88,no,
-11.05,1.00,yes,more than 1 min
-11.05,1.12,yes,about 60 s
-11.05,1.25,yes,about 30 s
-11.05,1.38,yes,
-11.05,1.50,yes,
-11.12,0.96,yes,
